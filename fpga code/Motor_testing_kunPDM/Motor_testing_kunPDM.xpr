@@ -4,12 +4,12 @@
 <!-- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.                   -->
 <!-- Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.   -->
 
-<Project Product="Vivado" Version="7" Minor="72" Path="C:/Users/jonas/Documents/3. Semester/Motor_testing_kunPDM/Motor_testing_kunPDM.xpr">
+<Project Product="Vivado" Version="7" Minor="72" Path="C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/.Xil/Vivado-29968-LAPTOP-SK2D05CI/PrjAr/_X_/Motor_testing_kunPDM.xpr">
   <DefaultLaunch Dir="$PRUNDIR"/>
   <Configuration>
-    <Option Name="Id" Val="17cec3ff8afc45c5bfe825765100cdb3"/>
+    <Option Name="Id" Val="ee51b3a6eb7e46838621f61e3b2f17e2"/>
     <Option Name="Part" Val="xc7a35tcpg236-1"/>
-    <Option Name="CompiledLibDir" Val="$PCACHEDIR/compile_simlib"/>
+    <Option Name="CompiledLibDir" Val="C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/.Xil/Vivado-29968-LAPTOP-SK2D05CI/PrjAr/_X_/Motor_testing_kunPDM.cache/compile_simlib"/>
     <Option Name="CompiledLibDirXSim" Val=""/>
     <Option Name="CompiledLibDirModelSim" Val="$PCACHEDIR/compile_simlib/modelsim"/>
     <Option Name="CompiledLibDirQuesta" Val="$PCACHEDIR/compile_simlib/questa"/>
@@ -44,7 +44,7 @@
     <Option Name="SimulatorGccVersionRiviera" Val="9.3.0"/>
     <Option Name="SimulatorGccVersionActiveHdl" Val="9.3.0"/>
     <Option Name="BoardPart" Val="digilentinc.com:cmod_a7-35t:part0:1.2"/>
-    <Option Name="BoardPartRepoPaths" Val="$PPRDIR/../../../AppData/Roaming/Xilinx/Vivado/2026.1/xhub/board_store/xilinx_board_store"/>
+    <Option Name="BoardPartRepoPaths" Val="$PPRDIR/Motor_testing_kunPDM.board"/>
     <Option Name="ActiveSimSet" Val="sim_1"/>
     <Option Name="DefaultLib" Val="xil_defaultlib"/>
     <Option Name="ProjectType" Val="Default"/>
@@ -77,32 +77,42 @@
   <FileSets Version="1" Minor="32">
     <FileSet Name="sources_1" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
       <Filter Type="Srcs"/>
-      <File Path="$PPRDIR/../../pdm_local/pdm.srcs/sources_1/new/fullAdder.vhd">
+      <File Path="$PSRCDIR/sources_1/imports/new/fullAdder.vhd">
         <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../pdm_local/pdm.srcs/sources_1/new/fullAdder.vhd"/>
+          <Attr Name="ImportTime" Val="1795692183"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/../../pdm_local/pdm.srcs/sources_1/new/half_adder.vhd">
+      <File Path="$PSRCDIR/sources_1/imports/new/half_adder.vhd">
         <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../pdm_local/pdm.srcs/sources_1/new/half_adder.vhd"/>
+          <Attr Name="ImportTime" Val="1795692185"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/../../pdm_local/pdm.srcs/sources_1/new/in_out_store.vhd">
+      <File Path="$PSRCDIR/sources_1/imports/new/in_out_store.vhd">
         <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../pdm_local/pdm.srcs/sources_1/new/in_out_store.vhd"/>
+          <Attr Name="ImportTime" Val="1796028726"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/../../pdm_local/pdm.srcs/sources_1/new/main.vhd">
+      <File Path="$PSRCDIR/sources_1/imports/new/main.vhd">
         <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../pdm_local/pdm.srcs/sources_1/new/main.vhd"/>
+          <Attr Name="ImportTime" Val="1796028979"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PPRDIR/../../pdm_local/pdm.srcs/sources_1/new/out_downscale.vhd">
+      <File Path="$PSRCDIR/sources_1/imports/new/out_downscale.vhd">
         <FileInfo>
+          <Attr Name="ImportPath" Val="$PPRDIR/../../../../../../../../pdm_local/pdm.srcs/sources_1/new/out_downscale.vhd"/>
+          <Attr Name="ImportTime" Val="1796028927"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
@@ -113,6 +123,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PPRDIR/archive_project_summary.txt"/>
       <Config>
         <Option Name="DesignMode" Val="RTL"/>
         <Option Name="TopModule" Val="top"/>
