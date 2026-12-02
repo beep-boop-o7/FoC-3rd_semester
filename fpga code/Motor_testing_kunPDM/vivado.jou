@@ -1,0 +1,33 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec  2 12:57:42 2026
+# Process ID         : 29968
+# Current directory  : C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent34360 C:\Users\jonas\Documents\GitHub\FoC-3rd_semester\fpga code\3_sem_FOC_CONTROLLER_30_11\3_sem_FOC_CONTROLLER_30_11.xpr
+# Log file           : C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/vivado.log
+# Journal file       : C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11\vivado.jou
+# Running On         : LAPTOP-SK2D05CI
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 5 4600H with Radeon Graphics         
+# CPU Frequency      : 2994 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 16505 MB
+# Swap memory        : 10614 MB
+# Total Virtual      : 27120 MB
+# Available Virtual  : 20467 MB
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.xpr}
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+close_project
+open_project {C:/Users/jonas/Documents/3. Semester/Motor_testing_kunPDM/Motor_testing_kunPDM.xpr}
+update_compile_order -fileset sources_1
+archive_project {C:/Users/jonas/Documents/3. Semester/Motor_testing_kunPDM.xpr.zip} -temp_dir {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/.Xil/Vivado-29968-LAPTOP-SK2D05CI} -force -include_local_ip_cache
