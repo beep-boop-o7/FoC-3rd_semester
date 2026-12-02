@@ -1,0 +1,12 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../../pdm_local/pdm.srcs/sources_1/new/fullAdder.vhd" \
+"../../../../../../pdm_local/pdm.srcs/sources_1/new/half_adder.vhd" \
+"../../../../../../pdm_local/pdm.srcs/sources_1/new/in_out_store.vhd" \
+"../../../../../../pdm_local/pdm.srcs/sources_1/new/main.vhd" \
+"../../../../../../pdm_local/pdm.srcs/sources_1/new/out_downscale.vhd" \
+"../../../../Motor_testing_kunPDM.srcs/sources_1/new/top.vhd" \
+"../../../../Motor_testing_kunPDM.srcs/sim_1/new/tb_tob.vhd" \
+
+# Do not sort compile order
+nosort
