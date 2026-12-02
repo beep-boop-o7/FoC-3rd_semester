@@ -98,7 +98,7 @@ architecture rtl of ADC_Mux_Controller is
 
         converted := to_integer(unsigned(value)) - ADC_ZERO_CODE;
 
-        return to_signed(converted, 16);
+        return to_signed(converted, 12);
 
     end function;
 

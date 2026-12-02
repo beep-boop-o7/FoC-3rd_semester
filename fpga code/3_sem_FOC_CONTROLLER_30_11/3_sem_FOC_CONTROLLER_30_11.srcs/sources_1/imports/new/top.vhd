@@ -13,10 +13,10 @@ entity top is
         vc : out std_logic_vector(11 downto 0);
         theta : in std_logic_vector(15 downto 0); -- changed to here
         speed_meas : in  signed(15 downto 0); -- added port
-        Ialpha_out_topCore : out signed(19 downto 0);
-        Ibeta_out_topCore: out signed(19 downto 0);
-        Valpha_out_topCore : out signed (19 downto 0);
-        Vbeta_out_topCore : out signed (19 downto 0)
+        Ialpha_out_topCore : out signed(15 downto 0);
+        Ibeta_out_topCore: out signed(15 downto 0);
+        Valpha_out_topCore : out signed (15 downto 0);
+        Vbeta_out_topCore : out signed (15 downto 0)
     );
 end top;
 
@@ -4317,10 +4317,11 @@ vc <= std_logic_vector(
       
    --Some Outputs
    
-   Ialpha_out_topCore <= signed(ialpha); 
-   Ibeta_out_topCore  <= signed(ibeta);
+   Ialpha_out_topCore <= resize(signed(ialpha),16); 
+   Ialpha_out_topCore <= resize(signed(ialpha),16); 
+   Ibeta_out_topCore  <= resize(signed(ibeta),16);
     
-   Valpha_out_topCore <= valpha_motor; 
-   Vbeta_out_topCore <= vbeta_motor;
+   Valpha_out_topCore <= resize(valpha_motor,16); 
+   Vbeta_out_topCore <= resize(vbeta_motor,16);
     
 end Behavioral;

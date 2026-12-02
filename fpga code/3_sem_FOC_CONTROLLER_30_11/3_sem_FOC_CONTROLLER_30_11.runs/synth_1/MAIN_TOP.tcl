@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.runs/synth_1/MAIN_TOP.tcl"
+  variable script "C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.runs/synth_1/MAIN_TOP.tcl"
   variable category "vivado_synth"
 }
 
@@ -64,46 +64,45 @@ set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
-set_property webtalk.parent_dir {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.cache/wt} [current_project]
-set_property parent.project_path {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.xpr} [current_project]
+set_property webtalk.parent_dir {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.cache/wt} [current_project]
+set_property parent.project_path {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.xpr} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language VHDL [current_project]
-set_property ip_output_repo {c:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.cache/ip} [current_project]
+set_property ip_output_repo {c:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.cache/ip} [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_vhdl -library xil_defaultlib {
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/ADC_Interface.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/ADC_Mux_Controller.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/ADC_Feedback_Top.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/Error_calculation.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/Feedback_system.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/HFI.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/HFI_Demodulation.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/HFI_SinCos_LUT.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/HFI_Position_Error.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/HFI_PPL.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/HFI_Estimator.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/HF_Current_Extraction.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/HFI_Top.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/Hybrid_Observer.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/Sample_gen.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/Motor_model.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/SMO_Angle_Estimator.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/Top_system_for_feedback_system.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/imports/new/pi_controller.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/imports/new/foc_core.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/imports/new/top.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/imports/new/main.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/imports/new/fullAdder.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/imports/new/half_adder.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/imports/new/in_out_store.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/imports/new/out_downscale.vhd}
-  {C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/new/MAIN_TOP.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/ADC_Interface.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/ADC_Mux_Controller.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/ADC_Feedback_Top.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/Error_calculation.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/HFI.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/HFI_Demodulation.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/HFI_SinCos_LUT.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/HFI_Position_Error.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/HFI_PPL.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/HFI_Estimator.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/HF_Current_Extraction.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/HFI_Top.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/Hybrid_Observer.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/Sample_gen.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/Motor_model.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/SMO_Angle_Estimator.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/Top_system_for_feedback_system.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/imports/new/pi_controller.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/imports/new/foc_core.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/imports/new/top.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/imports/new/main.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/imports/new/fullAdder.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/imports/new/half_adder.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/imports/new/in_out_store.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/imports/new/out_downscale.vhd}
+  {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/MAIN_TOP.vhd}
 }
-read_ip -quiet {{C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xci}}
-set_property used_in_implementation false [get_files -all {{c:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.gen/sources_1/ip/xadc_wiz_0/xadc_wiz_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{c:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.gen/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xdc}}]
+read_ip -quiet {{C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xci}}
+set_property used_in_implementation false [get_files -all {{c:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.gen/sources_1/ip/xadc_wiz_0/xadc_wiz_0_ooc.xdc}}]
+set_property used_in_implementation false [get_files -all {{c:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.gen/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xdc}}]
 
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -114,8 +113,8 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc {{C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/constrs_1/imports/Downloads/CmodA7_Master.xdc}}
-set_property used_in_implementation false [get_files {{C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.srcs/constrs_1/imports/Downloads/CmodA7_Master.xdc}}]
+read_xdc {{C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/constrs_1/imports/Downloads/CmodA7_Master.xdc}}
+set_property used_in_implementation false [get_files {{C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/constrs_1/imports/Downloads/CmodA7_Master.xdc}}]
 
 read_xdc dont_touch.xdc
 set_property used_in_implementation false [get_files dont_touch.xdc]

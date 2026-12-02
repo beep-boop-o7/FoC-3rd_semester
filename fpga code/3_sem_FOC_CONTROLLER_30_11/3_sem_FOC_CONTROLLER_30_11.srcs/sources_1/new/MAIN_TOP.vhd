@@ -115,6 +115,11 @@
         signal ea : signed(11 downto 0);
         signal eb : signed(11 downto 0);
         signal ec : signed(11 downto 0);
+        
+        signal ea_16 : signed(15 downto 0);
+        signal eb_16 : signed(15 downto 0);
+        signal ec_16 : signed(15 downto 0);
+        
         signal va : std_logic_vector(11 downto 0);
         signal vb : std_logic_vector(11 downto 0);
         signal vc : std_logic_vector(11 downto 0);
@@ -156,7 +161,9 @@
     
         internal_reset <= reset_pipe(1);
     
-    
+    ea_16 <= resize(ea, 16);
+    eb_16 <= resize(eb, 16);
+    ec_16 <= resize(ec, 16);
     
         -- ADC FEEDBACK TOP
     
@@ -193,9 +200,9 @@
                 vd_ref_in  => vd_ref_placeholder,
                 vd_ref_out => vd_ref_hfi,
     
-                ia => ea,
-                ib => eb,
-                ic => ec,
+                ia => ea_16,
+                ib => eb_16,
+                ic => ec_16,
     
                 theta_est => theta_hfi,
                 omega_est => omega_hfi,

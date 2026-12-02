@@ -3,22 +3,22 @@
 # SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Fri Nov 27 11:18:05 2026
-# Process ID         : 17400
-# Current directory  : C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.runs/synth_1
+# Start of session at: Tue Dec  1 13:18:32 2026
+# Process ID         : 31484
+# Current directory  : C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.runs/synth_1
 # Command line       : vivado.exe -log MAIN_TOP.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source MAIN_TOP.tcl
-# Log file           : C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.runs/synth_1/MAIN_TOP.vds
-# Journal file       : C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.runs/synth_1\vivado.jou
-# Running On         : LAPTOP-UUTPC7FT
+# Log file           : C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.runs/synth_1/MAIN_TOP.vds
+# Journal file       : C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.runs/synth_1\vivado.jou
+# Running On         : LAPTOP-SK2D05CI
 # Platform           : Windows 11
 # Operating System   : 26300
-# Processor Detail   : AMD Ryzen 7 4700U with Radeon Graphics         
-# CPU Frequency      : 1996 MHz
-# CPU Physical cores : 8
-# CPU Logical cores  : 8
-# Host memory        : 7968 MB
-# Swap memory        : 13958 MB
-# Total Virtual      : 21926 MB
-# Available Virtual  : 12949 MB
+# Processor Detail   : AMD Ryzen 5 4600H with Radeon Graphics         
+# CPU Frequency      : 2994 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 16505 MB
+# Swap memory        : 10614 MB
+# Total Virtual      : 27120 MB
+# Available Virtual  : 9970 MB
 #-----------------------------------------------------------
 source MAIN_TOP.tcl -notrace

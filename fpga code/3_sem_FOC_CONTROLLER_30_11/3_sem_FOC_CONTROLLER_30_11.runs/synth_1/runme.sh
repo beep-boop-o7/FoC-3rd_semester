@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/FOC_DONE_UDEN_PDM.runs/synth_1'
+HD_PWD='C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

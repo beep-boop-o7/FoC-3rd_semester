@@ -129,8 +129,15 @@ architecture Behavioral of Top_system_for_feedback_system is
     -- 
     signal wire_valpha : signed(15 downto 0);
     signal wire_vbeta  : signed(15 downto 0);
+    signal wire_valpha_20 : signed(19 downto 0);
+    signal wire_vbeta_20  : signed(19 downto 0);
+    
 
 begin
+
+
+
+
 
 
     wire_fb_a_to_error <= ialpha_in;
@@ -226,7 +233,8 @@ begin
         
 
     -- MOTOR MODEL / adaptive STA SMO
-
+wire_valpha_20 <= resize(wire_valpha,20);
+wire_vbeta_20 <= resize(wire_valpha,20);
 
     U_MOTOR_MODEL : entity work.Motor_model
 
@@ -254,8 +262,8 @@ begin
             reset          => reset,
             sample_enable  => voltage_valid,
 
-            valpha         => wire_valpha, -- remeber these
-            vbeta          => wire_vbeta,
+            valpha         => wire_valpha_20, -- remeber these
+            vbeta          => wire_vbeta_20,
 
             ialpha         => wire_fb_a_to_error,
             ibeta          => wire_fb_b_to_error,

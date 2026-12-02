@@ -4,7 +4,7 @@
 <!-- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.                   -->
 <!-- Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.   -->
 
-<Project Product="Vivado" Version="7" Minor="72" Path="C:/Users/45222/Downloads/FocProjectFraGitHub/FoC-3rd_semester/fpga code/FOC_DONE_MED_PDM/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.xpr">
+<Project Product="Vivado" Version="7" Minor="72" Path="C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.xpr">
   <DefaultLaunch Dir="$PRUNDIR"/>
   <Configuration>
     <Option Name="Id" Val="5ad4bf06237a44f8bc0f5b6762e66c35"/>
@@ -260,7 +260,6 @@
       <File Path="$PSRCDIR/sources_1/new/Feedback_system.vhd">
         <FileInfo>
           <Attr Name="UserDisabled" Val="1"/>
-          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>

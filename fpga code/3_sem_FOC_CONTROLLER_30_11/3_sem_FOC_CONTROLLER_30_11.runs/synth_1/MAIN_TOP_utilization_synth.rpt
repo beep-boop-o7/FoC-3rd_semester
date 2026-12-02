@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
-| Date         : Fri Nov 27 11:19:59 2026
-| Host         : LAPTOP-UUTPC7FT running 64-bit major release  (build 9200)
+| Date         : Tue Dec  1 13:20:46 2026
+| Host         : LAPTOP-SK2D05CI running 64-bit major release  (build 9200)
 | Command      : report_utilization -file MAIN_TOP_utilization_synth.rpt -pb MAIN_TOP_utilization_synth.pb
 | Design       : MAIN_TOP
 | Device       : xc7a35tcpg236-1
@@ -31,15 +31,15 @@ Table of Contents
 +-------------------------+------+-------+------------+-----------+-------+
 |        Site Type        | Used | Fixed | Prohibited | Available | Util% |
 +-------------------------+------+-------+------------+-----------+-------+
-| Slice LUTs*             | 6077 |     0 |          0 |     20800 | 29.22 |
-|   LUT as Logic          | 6077 |     0 |          0 |     20800 | 29.22 |
+| Slice LUTs*             | 6074 |     0 |          0 |     20800 | 29.20 |
+|   LUT as Logic          | 6074 |     0 |          0 |     20800 | 29.20 |
 |   LUT as Memory         |    0 |     0 |          0 |      9600 |  0.00 |
-| Slice Registers         |  449 |     0 |          0 |     41600 |  1.08 |
-|   Register as Flip Flop |  449 |     0 |          0 |     41600 |  1.08 |
+| Slice Registers         |  459 |     0 |          0 |     41600 |  1.10 |
+|   Register as Flip Flop |  459 |     0 |          0 |     41600 |  1.10 |
 |   Register as Latch     |    0 |     0 |          0 |     41600 |  0.00 |
 | F7 Muxes                |    0 |     0 |          0 |     16300 |  0.00 |
 | F8 Muxes                |    0 |     0 |          0 |      8150 |  0.00 |
-| Unique Control Sets     |   21 |       |          0 |      8150 |  0.26 |
+| Unique Control Sets     |   22 |       |          0 |      8150 |  0.27 |
 +-------------------------+------+-------+------------+-----------+-------+
 * Warning! The Final LUT count, after physical optimizations and full implementation, is typically lower. Run opt_design after synthesis, if not already completed, for a more realistic count.
 Warning! LUT value is adjusted to account for LUT combining.
@@ -62,7 +62,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | 0     |          Yes |           - |          Set |
 | 0     |          Yes |           - |        Reset |
 | 70    |          Yes |         Set |            - |
-| 379   |          Yes |       Reset |            - |
+| 389   |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -86,34 +86,34 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +----------------+------+-------+------------+-----------+-------+
 |    Site Type   | Used | Fixed | Prohibited | Available | Util% |
 +----------------+------+-------+------------+-----------+-------+
-| DSPs           |   24 |     0 |          0 |        90 | 26.67 |
-|   DSP48E1 only |   24 |       |            |           |       |
+| DSPs           |   15 |     0 |          0 |        90 | 16.67 |
+|   DSP48E1 only |   15 |       |            |           |       |
 +----------------+------+-------+------------+-----------+-------+
 
 
 4. IO and GT Specific
 ---------------------
 
-+-----------------------------+------+-------+------------+-----------+--------+
-|          Site Type          | Used | Fixed | Prohibited | Available |  Util% |
-+-----------------------------+------+-------+------------+-----------+--------+
-| Bonded IOB                  |  122 |     0 |          0 |       106 | 115.09 |
-| Bonded IPADs                |    0 |     0 |          0 |        10 |   0.00 |
-| Bonded OPADs                |    0 |     0 |          0 |         4 |   0.00 |
-| PHY_CONTROL                 |    0 |     0 |          0 |         5 |   0.00 |
-| PHASER_REF                  |    0 |     0 |          0 |         5 |   0.00 |
-| OUT_FIFO                    |    0 |     0 |          0 |        20 |   0.00 |
-| IN_FIFO                     |    0 |     0 |          0 |        20 |   0.00 |
-| IDELAYCTRL                  |    0 |     0 |          0 |         5 |   0.00 |
-| IBUFDS                      |    0 |     0 |          0 |       104 |   0.00 |
-| GTPE2_CHANNEL               |    0 |     0 |          0 |         2 |   0.00 |
-| PHASER_OUT/PHASER_OUT_PHY   |    0 |     0 |          0 |        20 |   0.00 |
-| PHASER_IN/PHASER_IN_PHY     |    0 |     0 |          0 |        20 |   0.00 |
-| IDELAYE2/IDELAYE2_FINEDELAY |    0 |     0 |          0 |       250 |   0.00 |
-| IBUFDS_GTE2                 |    0 |     0 |          0 |         2 |   0.00 |
-| ILOGIC                      |    0 |     0 |          0 |       106 |   0.00 |
-| OLOGIC                      |    0 |     0 |          0 |       106 |   0.00 |
-+-----------------------------+------+-------+------------+-----------+--------+
++-----------------------------+------+-------+------------+-----------+-------+
+|          Site Type          | Used | Fixed | Prohibited | Available | Util% |
++-----------------------------+------+-------+------------+-----------+-------+
+| Bonded IOB                  |   58 |     0 |          0 |       106 | 54.72 |
+| Bonded IPADs                |    0 |     0 |          0 |        10 |  0.00 |
+| Bonded OPADs                |    0 |     0 |          0 |         4 |  0.00 |
+| PHY_CONTROL                 |    0 |     0 |          0 |         5 |  0.00 |
+| PHASER_REF                  |    0 |     0 |          0 |         5 |  0.00 |
+| OUT_FIFO                    |    0 |     0 |          0 |        20 |  0.00 |
+| IN_FIFO                     |    0 |     0 |          0 |        20 |  0.00 |
+| IDELAYCTRL                  |    0 |     0 |          0 |         5 |  0.00 |
+| IBUFDS                      |    0 |     0 |          0 |       104 |  0.00 |
+| GTPE2_CHANNEL               |    0 |     0 |          0 |         2 |  0.00 |
+| PHASER_OUT/PHASER_OUT_PHY   |    0 |     0 |          0 |        20 |  0.00 |
+| PHASER_IN/PHASER_IN_PHY     |    0 |     0 |          0 |        20 |  0.00 |
+| IDELAYE2/IDELAYE2_FINEDELAY |    0 |     0 |          0 |       250 |  0.00 |
+| IBUFDS_GTE2                 |    0 |     0 |          0 |         2 |  0.00 |
+| ILOGIC                      |    0 |     0 |          0 |       106 |  0.00 |
+| OLOGIC                      |    0 |     0 |          0 |       106 |  0.00 |
++-----------------------------+------+-------+------------+-----------+-------+
 
 
 5. Clocking
@@ -157,17 +157,17 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
 | LUT2     | 2301 |                 LUT |
-| LUT5     | 1869 |                 LUT |
+| LUT5     | 1873 |                 LUT |
 | CARRY4   | 1105 |          CarryLogic |
-| LUT6     |  956 |                 LUT |
+| LUT6     |  950 |                 LUT |
 | LUT3     |  762 |                 LUT |
-| LUT1     |  647 |                 LUT |
+| LUT1     |  646 |                 LUT |
 | LUT4     |  563 |                 LUT |
-| FDRE     |  379 |        Flop & Latch |
+| FDRE     |  389 |        Flop & Latch |
 | FDSE     |   70 |        Flop & Latch |
-| IBUF     |   68 |                  IO |
 | OBUF     |   54 |                  IO |
-| DSP48E1  |   24 |    Block Arithmetic |
+| DSP48E1  |   15 |    Block Arithmetic |
+| IBUF     |    4 |                  IO |
 | RAMB18E1 |    1 |        Block Memory |
 | BUFG     |    1 |               Clock |
 +----------+------+---------------------+
