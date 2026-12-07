@@ -1,0 +1,11 @@
+===================================
+Configuration Memory information
+===================================
+File Format        BIN
+Interface          SPIX1
+Size               4M
+Start Address      0x00000000
+End Address        0x003FFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x00000000    0x0021728B    Dec  7 10:18:10 2026    C:/Users/jonas/Documents/3. Semester/Motor_testing_kunPDM/Motor_testing_kunPDM.runs/impl_1/top.bit
