@@ -1,0 +1,110 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Dec  8 16:17:52 2026
+| Host         : LAPTOP-SK2D05CI running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file MAIN_TOP_control_sets_placed.rpt
+| Design       : MAIN_TOP
+| Device       : xc7a35t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    32 |
+|    Minimum number of control sets                        |    32 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    69 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    32 |
+| >= 0 to < 4        |     2 |
+| >= 4 to < 6        |     1 |
+| >= 6 to < 8        |     3 |
+| >= 8 to < 10       |     8 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     5 |
+| >= 16              |    12 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |             147 |           55 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              41 |           14 |
+| Yes          | No                    | No                     |             114 |           35 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             349 |          169 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+-------------------------------------------------------------+---------------------------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |                        Enable Signal                        |                  Set/Reset Signal                 | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+-------------------------------------------------------------+---------------------------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | comms/u_tx/tx_reg_i_1_n_12                                  | comms/u_tx/state                                  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | U_ADC_FEEDBACK/ADC_Mux_Controller_inst/mux_sel_reg[0]       | U_ADC_FEEDBACK/reset_pipe_reg[1]_0[0]             |                2 |              2 |         1.00 |
+|  clk_IBUF_BUFG | comms/u_tx/bit_idx[0]                                       | comms/u_tx/state                                  |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG |                                                             | comms/u_rx/cnt[6]_i_1__0_n_12                     |                2 |              6 |         3.00 |
+|  clk_IBUF_BUFG | U_ADC_FEEDBACK/ADC_Mux_Controller_inst/settle_counter_0[0]  | U_ADC_FEEDBACK/reset_pipe_reg[1]_0[0]             |                2 |              7 |         3.50 |
+|  clk_IBUF_BUFG | comms/u_tx/state_reg_n_12                                   | comms/u_tx/state                                  |                3 |              7 |         2.33 |
+|  clk_IBUF_BUFG | U_ADC_FEEDBACK/ADC_Mux_Controller_inst/theta_reg[0]         | U_ADC_FEEDBACK/ADC_Mux_Controller_inst/SR[0]      |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | comms/tx_data[7]_i_1_n_12                                   |                                                   |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | comms/u_rx/valid_i_1_n_12                                   |                                                   |                4 |              8 |         2.00 |
+|  clk_IBUF_BUFG | comms/u_rx/FSM_sequential_pstate_reg[0][0]                  |                                                   |                1 |              8 |         8.00 |
+|  clk_IBUF_BUFG | comms/u_rx/FSM_sequential_pstate_reg[1]_1[0]                |                                                   |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | comms/u_rx/FSM_sequential_pstate_reg[0]_0[0]                |                                                   |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | comms/u_rx/shreg_0[0]                                       |                                                   |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | comms/u_tx/state                                            |                                                   |                2 |              9 |         4.50 |
+|  clk_IBUF_BUFG | U_ADC_FEEDBACK/ADC_Interface_inst/xadc_inst/drdy_out        | U_ADC_FEEDBACK/reset_pipe_reg[1]_0[0]             |                4 |             12 |         3.00 |
+|  clk_IBUF_BUFG | U_ADC_FEEDBACK/ADC_Mux_Controller_inst/E[0]                 | U_ADC_FEEDBACK/reset_pipe_reg[1]_0[0]             |                8 |             14 |         1.75 |
+|  clk_IBUF_BUFG |                                                             | comms/u_rx/SR[0]                                  |                6 |             15 |         2.50 |
+|  clk_IBUF_BUFG | U_REST_OF_FOC/u_foc/u_speed_pi/FSM_onehot_state[0]_i_1_n_12 | U_REST_OF_FOC/u_foc/u_speed_pi/u[15]_i_1_n_12     |                4 |             15 |         3.75 |
+|  clk_IBUF_BUFG | U_REST_OF_FOC/u_foc/u_id_pi/FSM_onehot_state_reg[0]_0       |                                                   |                4 |             15 |         3.75 |
+|  clk_IBUF_BUFG | U_REST_OF_FOC/u_foc/u_iq_pi/FSM_onehot_state_reg[0]_0       |                                                   |                4 |             15 |         3.75 |
+|  clk_IBUF_BUFG | comms/u_rx/cmd_b_reg[1][0]                                  | reset_IBUF                                        |                5 |             16 |         3.20 |
+|  clk_IBUF_BUFG | comms/u_rx/E[0]                                             | reset_IBUF                                        |                4 |             16 |         4.00 |
+|  clk_IBUF_BUFG | comms/u_rx/FSM_sequential_pstate_reg[2]_0[0]                | reset_IBUF                                        |                4 |             16 |         4.00 |
+|  clk_IBUF_BUFG | U_REST_OF_FOC/u_foc/u_id_pi/FSM_onehot_state_reg[0]_0       | U_REST_OF_FOC/u_foc/u_id_pi/integ[31]_i_1_n_12    |                3 |             17 |         5.67 |
+|  clk_IBUF_BUFG | U_REST_OF_FOC/u_foc/u_iq_pi/FSM_onehot_state_reg[0]_0       | U_REST_OF_FOC/u_foc/u_iq_pi/integ[31]_i_1_n_12    |                3 |             17 |         5.67 |
+|  clk_IBUF_BUFG |                                                             | comms/tele_cnt[19]_i_1_n_12                       |                6 |             20 |         3.33 |
+|  clk_IBUF_BUFG | comms/u_rx/valid_reg_0                                      | reset_IBUF                                        |                6 |             22 |         3.67 |
+|  clk_IBUF_BUFG | comms/rep[0][1]_i_1_n_12                                    |                                                   |               11 |             27 |         2.45 |
+|  clk_IBUF_BUFG | U_REST_OF_FOC/u_foc/u_speed_pi/FSM_onehot_state[0]_i_1_n_12 | U_REST_OF_FOC/u_foc/u_speed_pi/integ[31]_i_1_n_12 |                5 |             31 |         6.20 |
+| ~clk_IBUF_BUFG |                                                             |                                                   |               16 |             51 |         3.19 |
+|  clk_IBUF_BUFG |                                                             |                                                   |               39 |             96 |         2.46 |
+|  clk_IBUF_BUFG | U_ADC_FEEDBACK/ADC_Mux_Controller_inst/theta_reg[0]         | internal_reset                                    |              112 |            144 |         1.29 |
++----------------+-------------------------------------------------------------+---------------------------------------------------+------------------+----------------+--------------+
+
+

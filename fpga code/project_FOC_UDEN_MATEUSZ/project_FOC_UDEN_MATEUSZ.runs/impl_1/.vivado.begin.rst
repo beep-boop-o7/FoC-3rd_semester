@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="jonas" Host="LAPTOP-SK2D05CI" Pid="21624" HostCore="12" HostMemory="016505966592">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="jonas" Host="LAPTOP-SK2D05CI" Pid="14492" HostCore="12" HostMemory="016505966592">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="jonas" Host="LAPTOP-SK2D05CI" Pid="23756" HostCore="12" HostMemory="016505966592">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="jonas" Host="LAPTOP-SK2D05CI" Pid="17432" HostCore="12" HostMemory="016505966592">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="jonas" Host="LAPTOP-SK2D05CI" Pid="9180" HostCore="12" HostMemory="016505966592">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="jonas" Host="LAPTOP-SK2D05CI" Pid="7956" HostCore="12" HostMemory="016505966592">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="jonas" Host="LAPTOP-SK2D05CI" Pid="11088" HostCore="12" HostMemory="016505966592">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="jonas" Host="LAPTOP-SK2D05CI" Pid="36740" HostCore="12" HostMemory="016505966592">
+    </Process>
+</ProcessHandle>
