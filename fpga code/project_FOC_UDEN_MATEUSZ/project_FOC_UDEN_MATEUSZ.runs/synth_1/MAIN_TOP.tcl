@@ -4,7 +4,7 @@
 
 set TIME_start [clock seconds] 
 namespace eval ::optrace {
-  variable script "C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/synth_1/MAIN_TOP.tcl"
+  variable script "/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/synth_1/MAIN_TOP.tcl"
   variable category "vivado_synth"
 }
 
@@ -57,8 +57,6 @@ if {$::dispatch::connected} {
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param general.usePosixSpawnForFork 1
-set_param chipscope.maxJobs 3
-set_param xicom.use_bs_reader 1
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7a35tcpg236-1
 
@@ -66,35 +64,35 @@ set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
-set_property webtalk.parent_dir {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.cache/wt} [current_project]
-set_property parent.project_path {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.xpr} [current_project]
+set_property webtalk.parent_dir {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.cache/wt} [current_project]
+set_property parent.project_path {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.xpr} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language VHDL [current_project]
-set_property ip_output_repo {c:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.cache/ip} [current_project]
+set_property ip_output_repo {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.cache/ip} [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_vhdl -library xil_defaultlib {
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Interface.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Mux_Controller.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Feedback_Top.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/pi_controller.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/foc_core.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/top.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/main.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/uart_rx.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/uart_tx.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/rpm_link.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/SMO_Angle_Estimator.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/fullAdder.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/half_adder.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/in_out_store.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/out_downscale.vhd}
-  {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/MAIN_TOP.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Interface.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Mux_Controller.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Feedback_Top.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/pi_controller.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/foc_core.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/top.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/uart_rx.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/uart_tx.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/rpm_link.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/SMO_Angle_Estimator.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/fullAdder.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/half_adder.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/in_out_store.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/out_downscale.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/MAIN_TOP.vhd}
 }
-read_ip -quiet {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xci}}
-set_property used_in_implementation false [get_files -all {{c:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.gen/sources_1/ip/xadc_wiz_0/xadc_wiz_0_ooc.xdc}}]
-set_property used_in_implementation false [get_files -all {{c:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.gen/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xdc}}]
+read_vhdl -library pdm {{/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/PDM_module.vhd}}
+read_ip -quiet {{/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xci}}
+set_property used_in_implementation false [get_files -all {{/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.gen/sources_1/ip/xadc_wiz_0/xadc_wiz_0_ooc.xdc}}]
+set_property used_in_implementation false [get_files -all {{/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.gen/sources_1/ip/xadc_wiz_0/xadc_wiz_0.xdc}}]
 
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
@@ -105,8 +103,8 @@ OPTRACE "Adding files" END { }
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/constrs_1/imports/Downloads/CmodA7_Master.xdc}}
-set_property used_in_implementation false [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/constrs_1/imports/Downloads/CmodA7_Master.xdc}}]
+read_xdc {{/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/constrs_1/imports/Downloads/CmodA7_Master.xdc}}
+set_property used_in_implementation false [get_files {{/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/constrs_1/imports/Downloads/CmodA7_Master.xdc}}]
 
 read_xdc dont_touch.xdc
 set_property used_in_implementation false [get_files dont_touch.xdc]

@@ -32,24 +32,24 @@ use IEEE.STD_LOGIC_1164.ALL;
 --use UNISIM.VComponents.all;
 
 entity out_downscale is
-    Port ( input  : in std_logic;
+    Port ( input  : in bit;
            clk    : in std_ulogic;
-           output : out std_logic);
+           output : out bit);
 end out_downscale;
 
 architecture Behavioral of out_downscale is
     component in_out_store is
-        Port ( i   : in std_logic;
+        Port ( i   : in bit;
                clk : in std_ulogic;
-               o   : out std_logic);
+               o   : out bit);
     end component;
     component half_adder is
-        Port ( a, b : in std_logic;
-         sum, c_out : out std_logic);
+        Port ( a, b : in bit;
+         sum, c_out : out bit);
     end component;
-    signal r, i : std_logic_vector (4 downto 0);
-    signal c : std_logic_vector (3 downto 0);
-    signal x : std_logic;
+    signal r, i : bit_vector (4 downto 0);
+    signal c : bit_vector (3 downto 0);
+    signal x : bit;
 begin
     x <= input xor i(4);
     

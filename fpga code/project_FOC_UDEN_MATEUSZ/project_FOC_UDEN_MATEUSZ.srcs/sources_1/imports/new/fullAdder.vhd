@@ -32,12 +32,12 @@ use IEEE.STD_LOGIC_1164.ALL;
 --use UNISIM.VComponents.all;
 
 entity fullAdder is
-    Port ( a, b, c_in : in std_logic;
-           sum, c_out : out std_logic);
+    Port ( a, b, c_in : in bit;
+           sum, c_out : out bit);
 end fullAdder;
 
 architecture Behavioral of fullAdder is
-    signal x : std_logic;
+    signal x : bit;
 begin
     x     <= a xor b;
     sum   <= x xor c_in;

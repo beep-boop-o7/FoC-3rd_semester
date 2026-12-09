@@ -11,14 +11,14 @@
 
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
-use IEEE.NUMERIC_STD.ALL;
+use IEEE.NUMERIC_BIT.ALL;
 
 entity ADC_Mux_Controller is
 
     generic (
 
         -- Number of FPGA clock cycles to wait after changing mux channel.
-        SETTLE_CYCLES : positive := 120;
+        SETTLE_CYCLES : positive := 13; -- 12mHz / 13 = ~923kHz
 
         -- ADC zero-current offset.
         -- 2048 assumes a 12-bit ADC with a midpoint-biased sensor.
@@ -29,22 +29,22 @@ entity ADC_Mux_Controller is
         MUX_SEL_WIDTH : positive := 2;
 
         -- Multiplexer selection codes.
-        MUX_A_SEL : std_logic_vector(1 downto 0) := "000";
-        MUX_B_SEL : std_logic_vector(1 downto 0) := "001";
-        MUX_C_SEL : std_logic_vector(1 downto 0) := "010"
+        MUX_A_SEL : bit_vector(1 downto 0) := "00";
+        MUX_B_SEL : bit_vector(1 downto 0) := "01";
+        MUX_C_SEL : bit_vector(1 downto 0) := "10"
     );
 
     port (
-        clk   : in std_logic;
-        reset : in std_logic;
+        clk   : in std_ulogic;
+        reset : in bit;
 
         -- ADC input
-        adc_data  : in std_logic_vector(11 downto 0);
-        adc_valid : in std_logic;
+        adc_data  : in bit_vector(11 downto 0);
+        adc_valid : in bit;
 
         -- External multiplexer selection
-        mux_sel : out std_logic_vector(MUX_SEL_WIDTH - 1 downto 0);
-        mux_en_n : out std_logic;
+        mux_sel : out bit_vector(1 downto 0);
+        mux_en_n : out bit;
         
         -- Measured phase currents
         ia_mux : out signed(11 downto 0);
@@ -52,7 +52,7 @@ entity ADC_Mux_Controller is
         ic_mux : out signed(11 downto 0);
 
         -- Pulses after all three currents have been collected
-        current_valid : out std_logic
+        current_valid : out bit
     );
 
 end entity;
@@ -73,14 +73,14 @@ architecture rtl of ADC_Mux_Controller is
 
     signal settle_counter : integer range 0 to SETTLE_CYCLES - 1 := 0;
 
-    signal mux_sel_reg : std_logic_vector(MUX_SEL_WIDTH - 1 downto 0) := MUX_A_SEL;
-    signal mux_en_n_reg : std_logic := '1'; -- Keep mux disabled during reset
+    signal mux_sel_reg : bit_vector(1 downto 0) := MUX_A_SEL;
+    signal mux_en_n_reg : bit := '1'; -- Keep mux disabled during reset
 
     signal ia_reg : signed(11 downto 0) := (others => '0');
     signal ib_reg : signed(11 downto 0) := (others => '0');
     signal ic_reg : signed(11 downto 0) := (others => '0');
 
-    signal current_valid_reg : std_logic := '0';
+    signal current_valid_reg : bit := '0';
 
     --------------------------------------------------------------------------
     -- Convert 12-bit unsigned ADC result into signed current representation.
@@ -89,7 +89,7 @@ architecture rtl of ADC_Mux_Controller is
     --------------------------------------------------------------------------
 
     function adc_to_signed (
-        value : std_logic_vector(11 downto 0)
+        value : bit_vector(11 downto 0)
     ) return signed is
 
         variable converted : integer;

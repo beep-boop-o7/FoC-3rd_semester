@@ -17,91 +17,83 @@
     
     library IEEE;
     use IEEE.STD_LOGIC_1164.ALL;
-    use IEEE.NUMERIC_STD.ALL;
+    use IEEE.NUMERIC_BIT.ALL;
     
     entity MAIN_TOP is
         port (
-            clk : in std_logic;
-            reset : in std_logic;
+            clk : in std_ulogic;
+            reset : in bit;
     
             -- ADC interface pins
             xa_p : in std_logic_vector(0 downto 0);
             xa_n : in std_logic_vector(0 downto 0);
     
-            mux_sel : out std_logic_vector(1 downto 0);
+            mux_sel : out bit_vector(1 downto 0);
             
             --comms
-            
             uart_rx_pin : in std_logic;
-            uart_tx_pin : out std_logic;
+            uart_tx_pin : out bit;
             
             -- PDM
-            pdm_a : out std_logic;
-            pdm_b : out std_logic;
-            pdm_c : out std_logic
-            
-            
+            pdm_a : out bit;
+            pdm_b : out bit;
+            pdm_c : out bit
+              
         );
     end MAIN_TOP;
     
     
-    architecture Structural of MAIN_TOP is
+architecture Structural of MAIN_TOP is
+    
+    component PDM_module is
+        Port ( increment_in : in bit_vector(11 downto 0);
+           clk       : in std_ulogic;
+           output    : out bit);
+    end component;
     
     
-        -- RESET
-    
-        signal reset_pipe : std_logic_vector(1 downto 0) := "11";
-        signal internal_reset : std_logic;
-    
+        -- RESET    
+        signal reset_pipe : bit_vector(1 downto 0) := "11";
+        signal internal_reset : bit;
      
-        -- ADC FEEDBACK
-    
-        signal current_valid : std_logic;
-    
-        -- FEEDABCK TOP
+        -- ADC FEEDBACK    
+        signal current_valid : bit;
         
+        -- FEEDABCK TOP
         signal feedbackTop_to_mainTop_a : signed(15 downto 0);
         signal feedbackTop_to_mainTop_b : signed(15 downto 0);
         
         -- HFI
-      
-    
         signal vd_ref_hfi : signed(15 downto 0);
     
         signal theta_hfi : unsigned(7 downto 0);
         signal omega_hfi : signed(31 downto 0);
     
-        signal hfi_valid : std_logic;
+        signal hfi_valid : bit;
     
     
         -- ADAPTIVE STA-SMO
-     
-    
         signal theta_smo : unsigned(7 downto 0);
         signal omega_smo : signed(31 downto 0);
     
-        signal smo_valid : std_logic;
+        signal smo_valid : bit;
     
         signal id_feedback : signed(15 downto 0);
         signal iq_feedback : signed(15 downto 0);
     
-        signal alpha_error : std_logic_vector(15 downto 0);
-        signal beta_error  : std_logic_vector(15 downto 0);
+        signal alpha_error : bit_vector(15 downto 0);
+        signal beta_error  : bit_vector(15 downto 0);
     
-        signal error_valid : std_logic;
+        signal error_valid : bit;
     
-      
         -- HYBRID OBSERVER
-    
-    
         signal theta_hybrid : unsigned(7 downto 0);
         signal omega_hybrid : signed(31 downto 0);
     
-        signal hybrid_valid : std_logic;
+        signal hybrid_valid : bit;
     
     
         -- REST OF FOC (TOP.VHD)
-    
         signal ea : signed(11 downto 0);
         signal eb : signed(11 downto 0);
         signal ec : signed(11 downto 0);
@@ -110,10 +102,10 @@
         signal eb_16 : signed(15 downto 0);
         signal ec_16 : signed(15 downto 0);
         
-        signal va : std_logic_vector(11 downto 0);
-        signal vb : std_logic_vector(11 downto 0);
-        signal vc : std_logic_vector(11 downto 0);
-        signal theta_foc_in : std_logic_vector(15 downto 0);
+        signal va : bit_vector(11 downto 0);
+        signal vb : bit_vector(11 downto 0);
+        signal vc : bit_vector(11 downto 0);
+        signal theta_foc_in : bit_vector(15 downto 0);
         
         
     
@@ -140,29 +132,29 @@
         signal speed_ref : signed(15 downto 0);
         signal Kp : signed(15 downto 0);
         signal Ki : signed(15 downto 0);
-        signal dummy_1 : std_logic;
-        signal dummy_2 : std_logic;
-        signal dummy_3 : std_logic;
+        signal dummy_1 : bit;
+        signal dummy_2 : bit;
+        signal dummy_3 : bit;
         
         --
         -- Angle and speed selected by Hybrid Observer
            signal theta_selected : unsigned(15 downto 0);
            signal omega_selected : signed(31 downto 16);
     
-           signal observer_valid : std_logic;
+           signal observer_valid : bit;
     
             -- Debug outputs
            signal theta_hfi_debug : unsigned(15 downto 8);
            signal theta_smo_debug : unsigned(15 downto 8);  
     
-          signal  hfi_valid_debug : std_logic;
-           signal smo_valid_debug : std_logic;
-                      signal pot_ref : std_logic;
+           signal  hfi_valid_debug : bit;
+           signal smo_valid_debug  : bit;
+           signal pot_ref          : bit;
                       
-                      signal sample_enable_smo : std_logic := '0';
-signal div4_counter      : unsigned(1 downto 0) := (others => '0');
+           signal sample_enable_smo : bit := '0';
+           signal div4_counter      : unsigned(1 downto 0) := (others => '0');
         
-    signal angle_valid_dummy : std_logic;
+           signal angle_valid_dummy : bit;
     
     begin
     
@@ -205,7 +197,6 @@ signal div4_counter      : unsigned(1 downto 0) := (others => '0');
                 xa_n          => xa_n,
     
                 mux_sel       => mux_sel,
-                pot_ref       => pot_ref,
     
                 ia            => ea,
                 ib            => eb,
@@ -226,15 +217,15 @@ signal div4_counter      : unsigned(1 downto 0) := (others => '0');
             Valpha_out_topCore => valpha_bridge,
             Vbeta_out_topCore  => vbeta_bridge,
     
-            ia => std_logic_vector(ea),
-            ib => std_logic_vector(eb),
-            ic => std_logic_vector(ec),
+            ia => bit_vector(ea),
+            ib => bit_vector(eb),
+            ic => bit_vector(ec),
        
             va => va,
             vb => vb,
             vc => vc,      
             
-            theta => std_logic_vector(theta_hybrid_temp), 
+            theta => bit_vector(theta_hybrid_temp), 
             
             speed_meas => omega_hybrid_temp, 
             speed_ref => speed_ref,
@@ -245,29 +236,11 @@ signal div4_counter      : unsigned(1 downto 0) := (others => '0');
             );
             
             --PDM
-        PDM_GEN_A : entity work.U_PDM_Top
-            port map (
             
-            increment_in => va,
-            clk          => clk,
-            output       => pdm_a
-            );
-    
-        PDM_GEN_B : entity work.U_PDM_Top
-        
-            port map (
-            increment_in => vb,
-            clk          => clk,
-            output       => pdm_b
-            );
-    
-        PDM_GEN_C : entity work.U_PDM_Top
-        
-            port map (
-            increment_in => vc,
-            clk          => clk,
-            output       => pdm_c
-            );
+        PDM_gen_A:PDM_module Port map( increment_in => va, clk => clk, output => pdm_a);
+        PDM_gen_B:PDM_module Port map( increment_in => vb, clk => clk, output => pdm_b);
+        PDM_gen_C:PDM_module Port map( increment_in => vc, clk => clk, output => pdm_c);
+
     
         -- MAIN OUTPUTS
     

@@ -26,7 +26,7 @@
 
 library ieee;
 use ieee.std_logic_1164.all;
-use ieee.numeric_std.all;
+use ieee.numeric_bit.all;
 
 entity rpm_link is
   generic (
@@ -39,61 +39,61 @@ entity rpm_link is
     KI_INIT              : natural  := 20
   );
   port (
-    clk          : in  std_logic;
-    rst          : in  std_logic;                  -- synchronous, active high
+    clk          : in  std_ulogic;
+    rst          : in  bit;                  -- synchronous, active high
     uart_rx_pin  : in  std_logic;                  -- from Arduino TX1 (through level shifter)
-    uart_tx_pin  : out std_logic;                  -- to Arduino RX1
+    uart_tx_pin  : out bit;                  -- to Arduino RX1
     meas_freq    : in  signed(15 downto 0);        -- measured electrical frequency from the FOC logic (0.1 Hz)
     ref_freq     : out signed(15 downto 0);        -- reference electrical frequency to the sine generator (0.1 Hz)
     kp_val       : out signed(15 downto 0);      -- Kp to the FOC logic
     ki_val       : out signed(15 downto 0);      -- Ki to the FOC logic
-    ref_valid    : out std_logic;                  -- 1-clock pulse for every accepted reference packet
-    link_ok      : out std_logic;                  -- '1' while the watchdog has not expired
-    bad_packet   : out std_logic                   -- 1-clock pulse: checksum error, unknown command, framing error or timeout
+    ref_valid    : out bit;                  -- 1-clock pulse for every accepted reference packet
+    link_ok      : out bit;                  -- '1' while the watchdog has not expired
+    bad_packet   : out bit                   -- 1-clock pulse: checksum error, unknown command, framing error or timeout
   );
 end entity rpm_link;
 
 architecture rtl of rpm_link is
 
-  constant HDR_CMD : std_logic_vector(7 downto 0) := x"A5";
-  constant HDR_RPL : std_logic_vector(7 downto 0) := x"5A";
-  constant CMD_REF : std_logic_vector(7 downto 0) := x"01";
-  constant CMD_KP  : std_logic_vector(7 downto 0) := x"02";
-  constant CMD_KI  : std_logic_vector(7 downto 0) := x"03";
-  constant ID_SPEED : std_logic_vector(7 downto 0) := x"01";
-  constant ID_KP    : std_logic_vector(7 downto 0) := x"02";
-  constant ID_KI    : std_logic_vector(7 downto 0) := x"03";
+  constant HDR_CMD : bit_vector(7 downto 0) := x"A5";
+  constant HDR_RPL : bit_vector(7 downto 0) := x"5A";
+  constant CMD_REF : bit_vector(7 downto 0) := x"01";
+  constant CMD_KP  : bit_vector(7 downto 0) := x"02";
+  constant CMD_KI  : bit_vector(7 downto 0) := x"03";
+  constant ID_SPEED : bit_vector(7 downto 0) := x"01";
+  constant ID_KP    : bit_vector(7 downto 0) := x"02";
+  constant ID_KI    : bit_vector(7 downto 0) := x"03";
 
   -- UART blocks
-  signal rx_data  : std_logic_vector(7 downto 0);
-  signal rx_valid : std_logic;
-  signal rx_err   : std_logic;
-  signal tx_start : std_logic := '0';
-  signal tx_data  : std_logic_vector(7 downto 0) := (others => '0');
-  signal tx_busy  : std_logic;
+  signal rx_data  : bit_vector(7 downto 0);
+  signal rx_valid : bit;
+  signal rx_err   : bit;
+  signal tx_start : bit := '0';
+  signal tx_data  : bit_vector(7 downto 0) := (others => '0');
+  signal tx_busy  : bit;
 
   -- parser
   type pstate_t is (P_HDR, P_CMD, P_HI, P_LO, P_CK);
   signal pstate    : pstate_t := P_HDR;
-  signal cmd_b, hi_b, lo_b : std_logic_vector(7 downto 0) := (others => '0');
+  signal cmd_b, hi_b, lo_b : bit_vector(7 downto 0) := (others => '0');
   signal bt_cnt    : integer range 0 to BYTE_TIMEOUT_CYCLES := 0;
   signal wd_cnt    : integer range 0 to WATCHDOG_CYCLES := WATCHDOG_CYCLES;  -- starts expired
   signal ref_i     : signed(15 downto 0) := (others => '0');
   signal kp_i      : unsigned(15 downto 0) := to_unsigned(KP_INIT, 16);
   signal ki_i      : unsigned(15 downto 0) := to_unsigned(KI_INIT, 16);
-  signal link_ok_i : std_logic := '0';
-  signal ref_valid_i  : std_logic := '0';
-  signal bad_packet_i : std_logic := '0';
+  signal link_ok_i : bit := '0';
+  signal ref_valid_i  : bit := '0';
+  signal bad_packet_i : bit := '0';
 
   -- telemetry sender
-  type byte_array_t is array (0 to 4) of std_logic_vector(7 downto 0);
+  type byte_array_t is array (0 to 4) of bit_vector(7 downto 0);
   type tstate_t is (T_IDLE, T_BUILD, T_LOAD, T_WAIT_BUSY, T_WAIT_DONE);
   signal tstate    : tstate_t := T_IDLE;
   signal rep       : byte_array_t := (others => (others => '0'));
   signal tx_idx    : integer range 0 to 4 := 0;
   signal frame_idx : integer range 0 to 2 := 0;
   signal tele_cnt  : integer range 0 to TELEMETRY_CYCLES - 1 := 0;
-  signal tele_pend : std_logic := '0';
+  signal tele_pend : bit := '0';
 
 begin
 
@@ -119,7 +119,7 @@ begin
   ---------------------------------------------------------------------------
   parser : process (clk)
     variable v : signed(15 downto 0);
-    variable w : std_logic_vector(15 downto 0);
+    variable w : bit_vector(15 downto 0);
   begin
     if rising_edge(clk) then
       ref_valid_i  <= '0';
@@ -223,8 +223,8 @@ begin
   -- Telemetry sender: every TELEMETRY_CYCLES send speed, Kp and Ki to the Arduino
   ---------------------------------------------------------------------------
   replier : process (clk)
-    variable id  : std_logic_vector(7 downto 0);
-    variable val : std_logic_vector(15 downto 0);
+    variable id  : bit_vector(7 downto 0);
+    variable val : bit_vector(15 downto 0);
   begin
     if rising_edge(clk) then
       tx_start <= '0';
@@ -248,9 +248,9 @@ begin
         when T_BUILD =>
           -- values are captured here, so all bytes of one frame belong together
           case frame_idx is
-            when 0      => id := ID_SPEED; val := std_logic_vector(meas_freq);
-            when 1      => id := ID_KP;    val := std_logic_vector(kp_i);
-            when others => id := ID_KI;    val := std_logic_vector(ki_i);
+            when 0      => id := ID_SPEED; val := bit_vector(meas_freq);
+            when 1      => id := ID_KP;    val := bit_vector(kp_i);
+            when others => id := ID_KI;    val := bit_vector(ki_i);
           end case;
           rep(0) <= HDR_RPL;
           rep(1) <= id;

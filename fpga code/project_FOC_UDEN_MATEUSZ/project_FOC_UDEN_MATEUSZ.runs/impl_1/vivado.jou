@@ -1,24 +1,24 @@
 #-----------------------------------------------------------
 # Vivado v2026.1 (64-bit)
-# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Tue Dec  8 16:16:31 2026
-# Process ID         : 13904
-# Current directory  : C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/impl_1
-# Command line       : vivado.exe -log MAIN_TOP.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source MAIN_TOP.tcl -notrace
-# Log file           : C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/impl_1/MAIN_TOP.vdi
-# Journal file       : C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/impl_1\vivado.jou
-# Running On         : LAPTOP-SK2D05CI
-# Platform           : Windows 11
-# Operating System   : 26300
-# Processor Detail   : AMD Ryzen 5 4600H with Radeon Graphics         
-# CPU Frequency      : 2994 MHz
-# CPU Physical cores : 6
-# CPU Logical cores  : 12
-# Host memory        : 16505 MB
-# Swap memory        : 10614 MB
-# Total Virtual      : 27120 MB
-# Available Virtual  : 5686 MB
+# Start of session at: Wed Dec  9 02:41:49 2026
+# Process ID         : 33360
+# Current directory  : /home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/impl_1
+# Command line       : vivado -log MAIN_TOP.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source MAIN_TOP.tcl -notrace
+# Log file           : /home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/impl_1/MAIN_TOP.vdi
+# Journal file       : /home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/impl_1/vivado.jou
+# Running On         : T530Arch
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Core(TM) i7-3630QM CPU @ 2.40GHz
+# CPU Frequency      : 3212.340 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16569 MB
+# Swap memory        : 31999 MB
+# Total Virtual      : 48569 MB
+# Available Virtual  : 41851 MB
 #-----------------------------------------------------------
 source MAIN_TOP.tcl -notrace

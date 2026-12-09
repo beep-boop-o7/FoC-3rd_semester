@@ -1,21 +1,21 @@
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
-use IEEE.NUMERIC_STD.ALL;
+use IEEE.NUMERIC_BIT.ALL;
 
 entity pi_ctrl is
     generic (
         OUT_MAX : integer := 32767            -- output and integrator clamp (Q1.15)
     );
     port (
-        clk   : in  std_logic;
-        rst   : in  std_logic;
-        start : in  std_logic;                -- one-cycle pulse, once per control period
+        clk   : in  std_ulogic;
+        rst   : in  bit;
+        start : in  bit;                -- one-cycle pulse, once per control period
         ref   : in  signed(15 downto 0);      -- Q1.15
         meas  : in  signed(15 downto 0);      -- Q1.15
         kp    : in  signed(15 downto 0);      -- Q4.12
         ki    : in  signed(15 downto 0);      -- Q4.12, already includes Ts
         u     : out signed(15 downto 0);      -- Q1.15, saturated
-        done  : out std_logic
+        done  : out bit
         
     );
 end pi_ctrl;

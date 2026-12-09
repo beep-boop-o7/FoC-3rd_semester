@@ -31,29 +31,29 @@ use IEEE.STD_LOGIC_1164.ALL;
 --library UNISIM;
 --use UNISIM.VComponents.all;
 
-entity U_PDM_Top is
-    Port ( increment_in : in std_logic_vector(11 downto 0);
+entity PDM_module is
+    Port ( increment_in : in bit_vector(11 downto 0);
            clk       : in std_ulogic;
-           output    : out std_logic);
-end U_PDM_Top;
+           output    : out bit);
+end PDM_module;
 
-architecture Behavioral of U_PDM_Top is
+architecture Behavioral of PDM_module is
     component fullAdder is
-        Port ( a, b, c_in : in std_logic;
-               sum, c_out : out std_logic);
+        Port ( a, b, c_in : in bit;
+               sum, c_out : out bit);
     end component;
     component in_out_store is
-        Port ( i   : in std_logic;
+        Port ( i   : in bit;
                clk : in std_ulogic;
-               o   : out std_logic);
+               o   : out bit);
     end component;
     component out_downscale is
-        Port ( input  : in std_logic;
+        Port ( input  : in bit;
                clk    : in std_ulogic;
-               output : out std_logic);
+               output : out bit);
     end component;
-    signal r, i, c : std_logic_vector (11 downto 0);
-    signal increment : std_logic_vector (11 downto 0);
+    signal r, i, c : bit_vector (11 downto 0);
+    signal increment : bit_vector (11 downto 0);
 begin
 
 

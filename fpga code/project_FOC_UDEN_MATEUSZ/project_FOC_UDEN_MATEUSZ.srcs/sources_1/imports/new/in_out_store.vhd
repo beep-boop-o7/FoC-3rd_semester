@@ -32,13 +32,13 @@ use IEEE.STD_LOGIC_1164.ALL;
 --use UNISIM.VComponents.all;
 
 entity in_out_store is
-    Port ( i   : in std_logic;
+    Port ( i   : in bit;
            clk : in std_ulogic;
-           o   : out std_logic);
+           o   : out bit);
 end in_out_store;
 
 architecture Behavioral of in_out_store is
-    signal t : std_logic;
+    signal t : bit;
 begin
     process (clk)
     begin

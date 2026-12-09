@@ -4,17 +4,18 @@
 
 library ieee;
 use ieee.std_logic_1164.all;
+use ieee.numeric_bit.all;
 
 entity uart_tx is
   generic (
     CLKS_PER_BIT : positive := 104
   );
   port (
-    clk   : in  std_logic;
-    start : in  std_logic;
-    data  : in  std_logic_vector(7 downto 0);
-    busy  : out std_logic;
-    tx    : out std_logic
+    clk   : in  std_ulogic;
+    start : in  bit;
+    data  : in  bit_vector(7 downto 0);
+    busy  : out bit;
+    tx    : out bit
   );
 end entity uart_tx;
 
@@ -24,9 +25,9 @@ architecture rtl of uart_tx is
   signal cnt     : integer range 0 to CLKS_PER_BIT - 1 := 0;
   signal bit_idx : integer range 0 to 9 := 0;
   -- frame(0) = start bit, frame(8 downto 1) = data (LSB first), frame(9) = stop bit
-  signal frame   : std_logic_vector(9 downto 0) := (others => '1');
-  signal tx_reg  : std_logic := '1';
-  signal busy_i  : std_logic := '0';
+  signal frame   : bit_vector(9 downto 0) := (others => '1');
+  signal tx_reg  : bit := '1';
+  signal busy_i  : bit := '0';
 begin
 
   tx   <= tx_reg;

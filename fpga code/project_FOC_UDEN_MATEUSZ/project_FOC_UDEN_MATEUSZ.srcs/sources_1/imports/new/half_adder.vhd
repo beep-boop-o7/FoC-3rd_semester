@@ -32,8 +32,8 @@ use IEEE.STD_LOGIC_1164.ALL;
 --use UNISIM.VComponents.all;
 
 entity half_adder is
-    Port ( a, b : in std_logic;
-           sum, c_out : out std_logic);
+    Port ( a, b : in bit;
+           sum, c_out : out bit);
 end half_adder;
 
 architecture Behavioral of half_adder is

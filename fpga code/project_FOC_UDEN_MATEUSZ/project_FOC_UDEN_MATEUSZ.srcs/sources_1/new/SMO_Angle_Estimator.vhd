@@ -19,7 +19,7 @@
 
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
-use IEEE.NUMERIC_STD.ALL;
+use IEEE.NUMERIC_BIT.ALL;
 
 entity SMO_Angle_Estimator is
     generic (
@@ -33,10 +33,10 @@ entity SMO_Angle_Estimator is
         ROTOR_OFFSET : integer := 49152 --PLACEHILDER
     );
     port (
-        clk           : in  std_logic;
-        reset         : in  std_logic;
+        clk           : in  std_ulogic;
+        reset         : in  bit;
 
-        sample_enable : in  std_logic;
+        sample_enable : in  bit;
 
         -- Estimated back-EMF from Motor_Model
         ealpha_est    : in  signed(19 downto 0);
@@ -46,7 +46,7 @@ entity SMO_Angle_Estimator is
         theta_est     : out unsigned(15 downto 0);
         omega_est     : out signed(31 downto 0);
 
-        angle_valid   : out std_logic
+        angle_valid   : out bit
     );
 end SMO_Angle_Estimator;
 
@@ -56,9 +56,9 @@ architecture Behavioral of SMO_Angle_Estimator is
     signal theta_reg : unsigned(15 downto 0) := (others => '0');
     signal omega_reg : signed(31 downto 0)   := (others => '0');
 
-    signal valid_reg : std_logic := '0';
+    signal valid_reg : bit := '0';
 
-    signal angle_initialized : std_logic := '0';
+    signal angle_initialized : bit := '0';
 
 
     function cordic_atan2(

@@ -1,13 +1,13 @@
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
-use IEEE.NUMERIC_STD.ALL;
+use IEEE.NUMERIC_BIT.ALL;
 
 entity foc_core is
     port (
-        clk          : in  std_logic;
-        rst          : in  std_logic;
-        current_tick : in  std_logic;   -- ~20 kHz
-        speed_tick   : in  std_logic;   -- current_tick divided down
+        clk          : in  std_ulogic;
+        rst          : in  bit;
+        current_tick : in  bit;   -- ~20 kHz
+        speed_tick   : in  bit;   -- current_tick divided down
 
         speed_ref    : in  signed(15 downto 0);   -- Q1.15
         speed_meas   : in  signed(15 downto 0);
@@ -38,6 +38,7 @@ architecture rtl of foc_core is
 
 begin
 
+    
     kp_speed    <= Kp;
     ki_speed    <= Ki;
     kp_iq       <= Kp;
