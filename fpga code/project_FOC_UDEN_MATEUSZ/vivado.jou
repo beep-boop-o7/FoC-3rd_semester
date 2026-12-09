@@ -1,0 +1,173 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec  8 10:03:32 2026
+# Process ID         : 14152
+# Current directory  : C:/Users/jonas/AppData/Roaming/Xilinx/Vivado
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent12544
+# Log file           : C:/Users/jonas/AppData/Roaming/Xilinx/Vivado/vivado.log
+# Journal file       : C:/Users/jonas/AppData/Roaming/Xilinx/Vivado\vivado.jou
+# Running On         : LAPTOP-SK2D05CI
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 5 4600H with Radeon Graphics         
+# CPU Frequency      : 2994 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 16505 MB
+# Swap memory        : 10614 MB
+# Total Virtual      : 27120 MB
+# Available Virtual  : 14529 MB
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.xpr}
+update_compile_order -fileset sources_1
+add_files -norecurse {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/comms/comms_corrected/comms.srcs/sources_1/new/uart_rx.vhd C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/comms/comms_corrected/comms.srcs/sources_1/new/top.vhd C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/comms/comms_corrected/comms.srcs/sources_1/new/uart_tx.vhd C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/comms/comms_corrected/comms.srcs/sources_1/new/rpm_link.vhd}
+update_compile_order -fileset sources_1
+add_files -norecurse C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/comms/comms_corrected/comms.srcs/sources_1/new/top.vhd
+close [ open {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/top.vhd} w ]
+add_files {{C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/top.vhd}}
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/imports/new/top.vhd}}] -no_script -reset -force -quiet
+remove_files  {{C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/imports/new/top.vhd}}
+update_compile_order -fileset sources_1
+close [ open {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/topp.vhd} w ]
+add_files {{C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/topp.vhd}}
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+add_files -norecurse {{C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/imports/new/top.vhd}}
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/topp.vhd}}] -no_script -reset -force -quiet
+remove_files  {{C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/topp.vhd}}
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/top.vhd}}] -no_script -reset -force -quiet
+remove_files  {{C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/top.vhd}}
+file delete -force {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.srcs/sources_1/new/top.vhd}
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+reset_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+open_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.runs/impl_1/MAIN_TOP.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.runs/impl_1/MAIN_TOP.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.runs/impl_1/MAIN_TOP.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+close_hw_manager
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.runs/impl_1/MAIN_TOP.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/jonas/Documents/GitHub/FoC-3rd_semester/fpga code/3_sem_FOC_CONTROLLER_30_11/3_sem_FOC_CONTROLLER_30_11.runs/impl_1/MAIN_TOP.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+save_project_as project_FOC_UDEN_MATEUSZ {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ} -exclude_run_results -force
+import_files
+update_compile_order -fileset sources_1
+close_hw_manager
+close_design
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Top_system_for_feedback_system.vhd}}] -no_script -reset -force -quiet
+remove_files  {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Top_system_for_feedback_system.vhd}}
+file delete -force {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Top_system_for_feedback_system.vhd}
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Top.vhd}}] -no_script -reset -force -quiet
+remove_files  {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Top.vhd}}
+file delete -force {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Top.vhd}
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Estimator.vhd}}] -no_script -reset -force -quiet
+remove_files  {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Estimator.vhd}}
+file delete -force {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Estimator.vhd}
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI.vhd}}] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Carrier_Generator.vhd}}] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Demodulation.vhd}}] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_PPL.vhd}}] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Position_Error.vhd}}] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_SinCos_LUT.vhd}}] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HF_Current_Extraction.vhd}}] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Hybrid_Observer.vhd}}] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Motor_model.vhd}}] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Sample_gen.vhd}}] -no_script -reset -force -quiet
+remove_files  {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Carrier_Generator.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Demodulation.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_PPL.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Position_Error.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_SinCos_LUT.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HF_Current_Extraction.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Hybrid_Observer.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Motor_model.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Sample_gen.vhd}}
+file delete -force {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Carrier_Generator.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Demodulation.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_PPL.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_Position_Error.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HFI_SinCos_LUT.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/HF_Current_Extraction.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Hybrid_Observer.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Motor_model.vhd} {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Sample_gen.vhd}
+export_ip_user_files -of_objects  [get_files {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Error_calculation.vhd}}] -no_script -reset -force -quiet
+remove_files  {{C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Error_calculation.vhd}}
+file delete -force {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/Error_calculation.vhd}
+update_compile_order -fileset sources_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1
+open_hw_manager
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/impl_1/MAIN_TOP.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/impl_1/MAIN_TOP.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+archive_project {C:/Users/jonas/Documents/3. Semester/project_FOC_UDEN_MATEUSZ.xpr.zip} -temp_dir C:/Users/jonas/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-14152-LAPTOP-SK2D05CI -force -include_local_ip_cache
