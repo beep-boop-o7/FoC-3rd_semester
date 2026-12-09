@@ -4,8 +4,8 @@ INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detect
 # SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Wed Dec  9 02:39:59 2026
-# Process ID         : 32973
+# Start of session at: Wed Dec  9 13:12:37 2026
+# Process ID         : 49420
 # Current directory  : /home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/synth_1
 # Command line       : vivado -log MAIN_TOP.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source MAIN_TOP.tcl
 # Log file           : /home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/synth_1/MAIN_TOP.vds
@@ -14,13 +14,13 @@ INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detect
 # Platform           : unknown
 # Operating System   : unknown
 # Processor Detail   : Intel(R) Core(TM) i7-3630QM CPU @ 2.40GHz
-# CPU Frequency      : 2195.070 MHz
+# CPU Frequency      : 3275.113 MHz
 # CPU Physical cores : 4
 # CPU Logical cores  : 8
 # Host memory        : 16569 MB
 # Swap memory        : 31999 MB
 # Total Virtual      : 48569 MB
-# Available Virtual  : 41823 MB
+# Available Virtual  : 41843 MB
 #-----------------------------------------------------------
 source MAIN_TOP.tcl -notrace
 Command: synth_design -top MAIN_TOP -part xc7a35tcpg236-1 -incremental_mode off
@@ -31,15 +31,15 @@ INFO: [Device 21-403] Loading part xc7a35tcpg236-1
 INFO: [Designutils 20-5008] Incremental synthesis strategy off
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 33008
+INFO: [Synth 8-7075] Helper process launched with PID 49461
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2377.582 ; gain = 519.367 ; free physical = 3010 ; free virtual = 38590
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2377.312 ; gain = 518.062 ; free physical = 2489 ; free virtual = 38547
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-638] synthesizing module 'MAIN_TOP' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/MAIN_TOP.vhd:46]
 INFO: [Synth 8-638] synthesizing module 'ADC_Feedback_Top' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Feedback_Top.vhd:55]
 INFO: [Synth 8-638] synthesizing module 'ADC_Interface' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Interface.vhd:18]
-INFO: [Synth 8-3491] module 'xadc_wiz_0' declared at '/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/synth_1/.Xil/Vivado-32973-T530Arch/realtime/xadc_wiz_0_stub.vhdl:6' bound to instance 'xadc_inst' of component 'xadc_wiz_0' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Interface.vhd:81]
-INFO: [Synth 8-638] synthesizing module 'xadc_wiz_0' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/synth_1/.Xil/Vivado-32973-T530Arch/realtime/xadc_wiz_0_stub.vhdl:35]
+INFO: [Synth 8-3491] module 'xadc_wiz_0' declared at '/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/synth_1/.Xil/Vivado-49420-T530Arch/realtime/xadc_wiz_0_stub.vhdl:6' bound to instance 'xadc_inst' of component 'xadc_wiz_0' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Interface.vhd:81]
+INFO: [Synth 8-638] synthesizing module 'xadc_wiz_0' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/synth_1/.Xil/Vivado-49420-T530Arch/realtime/xadc_wiz_0_stub.vhdl:35]
 INFO: [Synth 8-256] done synthesizing module 'ADC_Interface' (0#1) [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Interface.vhd:18]
 INFO: [Synth 8-638] synthesizing module 'ADC_Mux_Controller' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Mux_Controller.vhd:61]
 	Parameter SETTLE_CYCLES bound to: 13 - type: integer 
@@ -49,7 +49,7 @@ INFO: [Synth 8-638] synthesizing module 'ADC_Mux_Controller' [/home/andreas/Proj
 	Parameter MUX_C_SEL bound to: 2'b10 
 INFO: [Synth 8-256] done synthesizing module 'ADC_Mux_Controller' (0#1) [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Mux_Controller.vhd:61]
 INFO: [Synth 8-256] done synthesizing module 'ADC_Feedback_Top' (0#1) [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Feedback_Top.vhd:55]
-INFO: [Synth 8-638] synthesizing module 'top' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/top.vhd:26]
+INFO: [Synth 8-638] synthesizing module 'top' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/FOC_top.vhd:26]
 INFO: [Synth 8-638] synthesizing module 'foc_core' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/foc_core.vhd:24]
 INFO: [Synth 8-638] synthesizing module 'pi_ctrl' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/pi_controller.vhd:23]
 	Parameter OUT_MAX bound to: 16384 - type: integer 
@@ -58,7 +58,7 @@ INFO: [Synth 8-638] synthesizing module 'pi_ctrl__parameterized0' [/home/andreas
 	Parameter OUT_MAX bound to: 32767 - type: integer 
 INFO: [Synth 8-256] done synthesizing module 'pi_ctrl__parameterized0' (0#1) [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/pi_controller.vhd:23]
 INFO: [Synth 8-256] done synthesizing module 'foc_core' (0#1) [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/foc_core.vhd:24]
-INFO: [Synth 8-256] done synthesizing module 'top' (0#1) [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/top.vhd:26]
+INFO: [Synth 8-256] done synthesizing module 'top' (0#1) [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/FOC_top.vhd:26]
 INFO: [Synth 8-3491] module 'PDM_module' declared at '/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/PDM_module.vhd:34' bound to instance 'PDM_gen_A' of component 'PDM_module' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/MAIN_TOP.vhd:240]
 INFO: [Synth 8-638] synthesizing module 'PDM_module' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/PDM_module.vhd:40]
 INFO: [Synth 8-3491] module 'fullAdder' declared at '/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/fullAdder.vhd:34' bound to instance 'b1' of component 'fullAdder' [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/PDM_module.vhd:65]
@@ -118,8 +118,8 @@ INFO: [Synth 8-638] synthesizing module 'SMO_Angle_Estimator' [/home/andreas/Pro
 	Parameter MIN_EMF_COMPONENT bound to: 8 - type: integer 
 INFO: [Synth 8-256] done synthesizing module 'SMO_Angle_Estimator' (0#1) [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/SMO_Angle_Estimator.vhd:54]
 INFO: [Synth 8-256] done synthesizing module 'MAIN_TOP' (0#1) [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/MAIN_TOP.vhd:46]
-WARNING: [Synth 8-3848] Net current_tick in module/entity top does not have driver. [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/top.vhd:76]
-WARNING: [Synth 8-3848] Net speed_meas_wire in module/entity top does not have driver. [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/top.vhd:75]
+WARNING: [Synth 8-3848] Net current_tick in module/entity top does not have driver. [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/FOC_top.vhd:76]
+WARNING: [Synth 8-3848] Net speed_meas_wire in module/entity top does not have driver. [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/FOC_top.vhd:75]
 WARNING: [Synth 8-7129] Port theta[15] in module top is either unconnected or has no load
 WARNING: [Synth 8-7129] Port theta[14] in module top is either unconnected or has no load
 WARNING: [Synth 8-7129] Port theta[1] in module top is either unconnected or has no load
@@ -141,18 +141,18 @@ WARNING: [Synth 8-7129] Port speed_meas[2] in module top is either unconnected o
 WARNING: [Synth 8-7129] Port speed_meas[1] in module top is either unconnected or has no load
 WARNING: [Synth 8-7129] Port speed_meas[0] in module top is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2486.551 ; gain = 628.336 ; free physical = 2892 ; free virtual = 38476
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2486.281 ; gain = 627.031 ; free physical = 2382 ; free virtual = 38441
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2501.395 ; gain = 643.180 ; free physical = 2884 ; free virtual = 38468
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2498.156 ; gain = 638.906 ; free physical = 2374 ; free virtual = 38433
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2501.395 ; gain = 643.180 ; free physical = 2884 ; free virtual = 38468
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2498.156 ; gain = 638.906 ; free physical = 2374 ; free virtual = 38433
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2501.395 ; gain = 0.000 ; free physical = 2884 ; free virtual = 38468
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2498.156 ; gain = 0.000 ; free physical = 2374 ; free virtual = 38433
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
@@ -170,27 +170,27 @@ Parsing XDC File [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/
 Finished Parsing XDC File [/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2607.133 ; gain = 0.000 ; free physical = 2810 ; free virtual = 38406
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2606.895 ; gain = 0.000 ; free physical = 2339 ; free virtual = 38398
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2607.168 ; gain = 0.000 ; free physical = 2809 ; free virtual = 38406
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2606.930 ; gain = 0.000 ; free physical = 2340 ; free virtual = 38399
 INFO: [Designutils 20-5008] Incremental synthesis strategy off
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2607.168 ; gain = 748.953 ; free physical = 2808 ; free virtual = 38407
+Finished Constraint Validation : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2606.930 ; gain = 747.680 ; free physical = 2348 ; free virtual = 38407
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a35tcpg236-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2615.137 ; gain = 756.922 ; free physical = 2808 ; free virtual = 38407
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2614.898 ; gain = 755.648 ; free physical = 2348 ; free virtual = 38407
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2615.137 ; gain = 756.922 ; free physical = 2808 ; free virtual = 38407
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2614.898 ; gain = 755.648 ; free physical = 2348 ; free virtual = 38407
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'ADC_Mux_Controller'
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'pi_ctrl'
@@ -259,7 +259,7 @@ INFO: [Synth 8-3354] encoded FSM with state register 'pstate_reg' using encoding
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'tstate_reg' using encoding 'sequential' in module 'rpm_link'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 2615.137 ; gain = 756.922 ; free physical = 2807 ; free virtual = 38409
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 2614.898 ; gain = 755.648 ; free physical = 2340 ; free virtual = 38401
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -434,7 +434,7 @@ WARNING: [Synth 8-13373] Removed Macro Instance : U_REST_OF_FOC/iq_temp/iq_temp,
 WARNING: [Synth 8-13373] Removed Macro Instance : U_REST_OF_FOC/ARG__6/ARG, of type : DSP48E1 in constant propagation
 WARNING: [Synth 8-13373] Removed Macro Instance : U_REST_OF_FOC/id_temp/id_temp, of type : DSP48E1 in constant propagation
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:58 ; elapsed = 00:00:58 . Memory (MB): peak = 2721.676 ; gain = 863.461 ; free physical = 2684 ; free virtual = 38303
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:58 ; elapsed = 00:00:58 . Memory (MB): peak = 2721.438 ; gain = 862.188 ; free physical = 2217 ; free virtual = 38278
 ---------------------------------------------------------------------------------
  Sort Area is  ARG_7 : 0 0 : 1937 4096 : Used 1 time 0
  Sort Area is  ARG_7 : 0 1 : 2159 4096 : Used 1 time 0
@@ -501,19 +501,19 @@ Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:07 ; elapsed = 00:01:08 . Memory (MB): peak = 2741.613 ; gain = 883.398 ; free physical = 2653 ; free virtual = 38282
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:07 ; elapsed = 00:01:08 . Memory (MB): peak = 2742.375 ; gain = 883.125 ; free physical = 2199 ; free virtual = 38259
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:01:09 ; elapsed = 00:01:10 . Memory (MB): peak = 2774.645 ; gain = 916.430 ; free physical = 2616 ; free virtual = 38246
+Finished Timing Optimization : Time (s): cpu = 00:01:09 ; elapsed = 00:01:10 . Memory (MB): peak = 2774.406 ; gain = 915.156 ; free physical = 2171 ; free virtual = 38231
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:01:12 ; elapsed = 00:01:13 . Memory (MB): peak = 2884.668 ; gain = 1026.453 ; free physical = 2491 ; free virtual = 38122
+Finished Technology Mapping : Time (s): cpu = 00:01:12 ; elapsed = 00:01:13 . Memory (MB): peak = 2884.430 ; gain = 1025.180 ; free physical = 2053 ; free virtual = 38113
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -531,37 +531,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:01:17 ; elapsed = 00:01:18 . Memory (MB): peak = 2965.480 ; gain = 1107.266 ; free physical = 2426 ; free virtual = 38060
+Finished IO Insertion : Time (s): cpu = 00:01:17 ; elapsed = 00:01:18 . Memory (MB): peak = 2964.242 ; gain = 1104.992 ; free physical = 1993 ; free virtual = 38053
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:01:17 ; elapsed = 00:01:18 . Memory (MB): peak = 2965.480 ; gain = 1107.266 ; free physical = 2422 ; free virtual = 38056
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:17 ; elapsed = 00:01:18 . Memory (MB): peak = 2964.242 ; gain = 1104.992 ; free physical = 1993 ; free virtual = 38053
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:18 ; elapsed = 00:01:19 . Memory (MB): peak = 2965.480 ; gain = 1107.266 ; free physical = 2422 ; free virtual = 38056
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:18 ; elapsed = 00:01:19 . Memory (MB): peak = 2964.242 ; gain = 1104.992 ; free physical = 1988 ; free virtual = 38048
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:01:18 ; elapsed = 00:01:19 . Memory (MB): peak = 2965.480 ; gain = 1107.266 ; free physical = 2422 ; free virtual = 38056
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:18 ; elapsed = 00:01:19 . Memory (MB): peak = 2964.242 ; gain = 1104.992 ; free physical = 1988 ; free virtual = 38048
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:01:18 ; elapsed = 00:01:19 . Memory (MB): peak = 2965.480 ; gain = 1107.266 ; free physical = 2422 ; free virtual = 38056
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:18 ; elapsed = 00:01:19 . Memory (MB): peak = 2964.242 ; gain = 1104.992 ; free physical = 1988 ; free virtual = 38048
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:01:18 ; elapsed = 00:01:19 . Memory (MB): peak = 2965.480 ; gain = 1107.266 ; free physical = 2422 ; free virtual = 38056
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:18 ; elapsed = 00:01:19 . Memory (MB): peak = 2964.242 ; gain = 1104.992 ; free physical = 1988 ; free virtual = 38048
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -609,18 +609,18 @@ Report Cell Usage:
 |17    |OBUF            |     6|
 +------+----------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:01:18 ; elapsed = 00:01:19 . Memory (MB): peak = 2965.480 ; gain = 1107.266 ; free physical = 2422 ; free virtual = 38056
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:18 ; elapsed = 00:01:19 . Memory (MB): peak = 2964.242 ; gain = 1104.992 ; free physical = 1988 ; free virtual = 38048
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 42 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:01:16 ; elapsed = 00:01:17 . Memory (MB): peak = 2965.480 ; gain = 1001.492 ; free physical = 2424 ; free virtual = 38059
-Synthesis Optimization Complete : Time (s): cpu = 00:01:18 ; elapsed = 00:01:19 . Memory (MB): peak = 2965.488 ; gain = 1107.266 ; free physical = 2424 ; free virtual = 38059
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:16 ; elapsed = 00:01:17 . Memory (MB): peak = 2964.242 ; gain = 996.219 ; free physical = 1988 ; free virtual = 38049
+Synthesis Optimization Complete : Time (s): cpu = 00:01:19 ; elapsed = 00:01:20 . Memory (MB): peak = 2964.250 ; gain = 1104.992 ; free physical = 1988 ; free virtual = 38049
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2965.488 ; gain = 0.000 ; free physical = 2589 ; free virtual = 38223
+Netlist sorting complete. Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2964.250 ; gain = 0.000 ; free physical = 2142 ; free virtual = 38202
 INFO: [Netlist 29-17] Analyzing 865 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3021.508 ; gain = 0.000 ; free physical = 2577 ; free virtual = 38213
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3020.270 ; gain = 0.000 ; free physical = 2145 ; free virtual = 38206
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
@@ -628,10 +628,10 @@ Synth Design complete | Checksum: abdac6bf
 INFO: [Common 17-83] Releasing license: Vivado_Synthesis
 102 Infos, 67 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:01:30 ; elapsed = 00:01:28 . Memory (MB): peak = 3021.543 ; gain = 1310.508 ; free physical = 2577 ; free virtual = 38213
-INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2343.709; main = 2329.419; forked = 369.285
-INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3817.430; main = 3021.512; forked = 1032.766
-Write ShapeDB Complete: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3045.520 ; gain = 0.000 ; free physical = 2576 ; free virtual = 38213
+synth_design: Time (s): cpu = 00:01:30 ; elapsed = 00:01:28 . Memory (MB): peak = 3020.305 ; gain = 1308.234 ; free physical = 2145 ; free virtual = 38205
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2191.795; main = 2120.429; forked = 321.956
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3817.191; main = 3020.273; forked = 1032.766
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3044.281 ; gain = 0.000 ; free physical = 2145 ; free virtual = 38205
 INFO: [Common 17-1381] The checkpoint '/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.runs/synth_1/MAIN_TOP.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file MAIN_TOP_utilization_synth.rpt -pb MAIN_TOP_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Wed Dec  9 02:41:35 2026...
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  9 13:14:13 2026...

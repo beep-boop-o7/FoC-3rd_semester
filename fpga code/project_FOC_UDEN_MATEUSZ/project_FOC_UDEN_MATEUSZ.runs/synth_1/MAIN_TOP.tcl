@@ -78,7 +78,7 @@ read_vhdl -library xil_defaultlib {
   {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/new/ADC_Feedback_Top.vhd}
   {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/pi_controller.vhd}
   {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/foc_core.vhd}
-  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/top.vhd}
+  {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/FOC_top.vhd}
   {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/uart_rx.vhd}
   {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/uart_tx.vhd}
   {/home/andreas/Projects/code/P3-Motor-Control/FoC-3rd_semester/fpga code/project_FOC_UDEN_MATEUSZ/project_FOC_UDEN_MATEUSZ.srcs/sources_1/imports/new/rpm_link.vhd}

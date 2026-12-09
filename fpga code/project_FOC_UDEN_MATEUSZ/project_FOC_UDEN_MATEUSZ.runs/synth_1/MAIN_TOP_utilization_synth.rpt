@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
-| Date         : Wed Dec  9 02:41:35 2026
+| Date         : Wed Dec  9 13:14:13 2026
 | Host         : T530Arch running 64-bit unknown
 | Command      : report_utilization -file MAIN_TOP_utilization_synth.rpt -pb MAIN_TOP_utilization_synth.pb
 | Design       : MAIN_TOP
